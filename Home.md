@@ -4,7 +4,7 @@
 2. [Mis en place de projet en talend](2.-Mis-en-place-de-projet-en-talend)
 3. [Étapes du projet](3.-Etapes-du-projet)
 4. [Dashboard Tableau](4.-Dashboard-Tableau)
-5. [Exécution du projet](5.-Exécution du projet)
+5. [Exécution du projet](5.-Exécution-du-projet)
 6. [Références](6.-References)
 
 **Architecture proposée [3]**
